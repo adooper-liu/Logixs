@@ -1,0 +1,2024 @@
+[
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "阶段与节点定义",
+    "address": "C15",
+    "old": "S9a",
+    "value": "s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D2",
+    "old": "S0",
+    "value": "s0",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J2",
+    "old": "S0​ 销售：\"要发货了\" / 计划：\"排一下船期\" / 你：\"需求已录入，等SO\"",
+    "value": "s0​ 销售：\"要发货了\" / 计划：\"排一下船期\" / 你：\"需求已录入，等SO\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D3",
+    "old": "S1",
+    "value": "s1",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J3",
+    "old": "S1​ 货代：\"舱位确认了\" / 船东：\"已放舱\" / 你：\"截关日X月X日，倒计时启动\"",
+    "value": "s1​ 货代：\"舱位确认了\" / 船东：\"已放舱\" / 你：\"截关日X月X日，倒计时启动\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D6",
+    "old": "S2",
+    "value": "s2",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J7",
+    "old": "S2​ 仓库：\"装好了\" / 车队：\"已封柜\" / 你：\"柜号XXX，封号XXX，待进港\"",
+    "value": "s2​ 仓库：\"装好了\" / 车队：\"已封柜\" / 你：\"柜号XXX，封号XXX，待进港\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D8",
+    "old": "S3",
+    "value": "s3",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J8",
+    "old": "S3​ 报关行：\"已申报\" / 码头：\"已收柜\" / 你：\"申报中，等放行\"",
+    "value": "s3​ 报关行：\"已申报\" / 码头：\"已收柜\" / 你：\"申报中，等放行\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D9",
+    "old": "S4",
+    "value": "s4",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D10",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D11",
+    "old": "S6",
+    "value": "s6",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J11",
+    "old": "S6​ 船东：\"已到港\" / 货代：\"船靠了\" / 你：\"到港，免堆期从今日算，倒计时X天\"",
+    "value": "s6​ 船东：\"已到港\" / 货代：\"船靠了\" / 你：\"到港，免堆期从今日算，倒计时X天\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D12",
+    "old": "S7",
+    "value": "s7",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J12",
+    "old": "S7​ 清关行：\"在清\" / 你：\"清关处理中，SLA 2-3天\"",
+    "value": "s7​ 清关行：\"在清\" / 你：\"清关处理中，SLA 2-3天\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D13",
+    "old": "S7a",
+    "value": "s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D14",
+    "old": "S8",
+    "value": "s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J14",
+    "old": "S8​ 清关行：\"已放行\" / 你：\"可提柜，提柜窗口X天\"",
+    "value": "s8​ 清关行：\"已放行\" / 你：\"可提柜，提柜窗口X天\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D15",
+    "old": "S9",
+    "value": "s9",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J15",
+    "old": "S9​ 车队：\"已提柜\" / 你：\"运输中，预计X日到仓\"",
+    "value": "s9​ 车队：\"已提柜\" / 你：\"运输中，预计X日到仓\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D16",
+    "old": "S10",
+    "value": "s10",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J16",
+    "old": "S10​ 仓库：\"已收货\" / 你：\"收货完成，待上架\"",
+    "value": "s10​ 仓库：\"已收货\" / 你：\"收货完成，待上架\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D17",
+    "old": "S10a",
+    "value": "s10a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D18",
+    "old": "S10b",
+    "value": "s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D19",
+    "old": "S11",
+    "value": "s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J19",
+    "old": "S11​ 仓库：\"已上架\" / 平台：\"库存可用\" / 你：\"可售状态，库存X件\"",
+    "value": "s11​ 仓库：\"已上架\" / 平台：\"库存可用\" / 你：\"可售状态，库存X件\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D20",
+    "old": "S11a",
+    "value": "s11a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D21",
+    "old": "S12",
+    "value": "s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J21",
+    "old": "S12​ 尾程商：\"已揽收\" / 你：\"派送中，追踪号XXX\"",
+    "value": "s12​ 尾程商：\"已揽收\" / 你：\"派送中，追踪号XXX\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D22",
+    "old": "S13",
+    "value": "s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "J22",
+    "old": "S13​ 尾程商：\"妥投\" / 平台：\"已送达\" / 你：\"履约完成\"",
+    "value": "s13​ 尾程商：\"妥投\" / 平台：\"已送达\" / 你：\"履约完成\"",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D23",
+    "old": "S9a",
+    "value": "s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "F30",
+    "old": "S6到港 → S8提柜",
+    "value": "s6到港 → s8提柜",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "F31",
+    "old": "S9提柜 → 还箱",
+    "value": "s9提柜 → 还箱",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "E42",
+    "old": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → S8 → S9 → S10 → S11 → S12 → S13",
+    "value": "s0 → s1 → s2 → s3 → s4 → s5 → s6 → s7 → s8 → s9 → s10 → s11 → s12 → s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C2",
+    "old": "S1 订舱完成，等装箱",
+    "value": "s1 订舱完成，等装箱",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C3",
+    "old": "S3 已进港",
+    "value": "s3 已进港",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C4",
+    "old": "S5 在途",
+    "value": "s5 在途",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C5",
+    "old": "S6 到港",
+    "value": "s6 到港",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C6",
+    "old": "S7 清关中",
+    "value": "s7 清关中",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C7",
+    "old": "S7a 查验场",
+    "value": "s7a 查验场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C8",
+    "old": "S7 清关未放行",
+    "value": "s7 清关未放行",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C9",
+    "old": "S8 已放行，待提",
+    "value": "s8 已放行，待提",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C10",
+    "old": "S9 已提柜，在途",
+    "value": "s9 已提柜，在途",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C11",
+    "old": "S10 已送仓",
+    "value": "s10 已送仓",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C12",
+    "old": "S10b",
+    "value": "s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C13",
+    "old": "S11 完成",
+    "value": "s11 完成",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C14",
+    "old": "S11a",
+    "value": "s11a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "14个错位场景全景",
+    "address": "C15",
+    "old": "S12→S13",
+    "value": "s12→s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F5",
+    "old": "订舱号，S1产生",
+    "value": "订舱号，s1产生",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G5",
+    "old": "S1-S13",
+    "value": "s1-s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G6",
+    "old": "S3-S18",
+    "value": "s3-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G7",
+    "old": "S1-S8",
+    "value": "s1-s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G8",
+    "old": "S1-S18",
+    "value": "s1-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G9",
+    "old": "S1-S4",
+    "value": "s1-s4",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G10",
+    "old": "S1-S18",
+    "value": "s1-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G11",
+    "old": "S5-S8",
+    "value": "s5-s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G12",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G13",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G14",
+    "old": "S1-S18",
+    "value": "s1-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G15",
+    "old": "S0-S18",
+    "value": "s0-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G16",
+    "old": "S2-S18",
+    "value": "s2-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G17",
+    "old": "S1-S18",
+    "value": "s1-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G18",
+    "old": "S1-S12",
+    "value": "s1-s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G19",
+    "old": "S1-S12",
+    "value": "s1-s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F20",
+    "old": "铅封号，S2生成；差异判定依据之一",
+    "value": "铅封号，s2生成；差异判定依据之一",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G20",
+    "old": "S2-S18",
+    "value": "s2-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F21",
+    "old": "装柜完成时间 = S2入场时间",
+    "value": "装柜完成时间 = s2入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G21",
+    "old": "S2",
+    "value": "s2",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F22",
+    "old": "出口报关提交时间 = S3入场时间",
+    "value": "出口报关提交时间 = s3入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G22",
+    "old": "S3",
+    "value": "s3",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G23",
+    "old": "S4",
+    "value": "s4",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F24",
+    "old": "实际开船时间 = S5入场时间；非空才允许流转",
+    "value": "实际开船时间 = s5入场时间；非空才允许流转",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G24",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F25",
+    "old": "实际到港时间 = S6入场时间",
+    "value": "实际到港时间 = s6入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G25",
+    "old": "S6",
+    "value": "s6",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F26",
+    "old": "免堆期天数；S6入场起算",
+    "value": "免堆期天数；s6入场起算",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G26",
+    "old": "S6-S8",
+    "value": "s6-s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F27",
+    "old": "免用箱天数；S9入场起算",
+    "value": "免用箱天数；s9入场起算",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G27",
+    "old": "S9-S18",
+    "value": "s9-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G28",
+    "old": "S6-S8",
+    "value": "s6-s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G29",
+    "old": "S9-S18",
+    "value": "s9-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F30",
+    "old": "是否查验扣留，默认 false；true 时流转 S7a",
+    "value": "是否查验扣留，默认 false；true 时流转 s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G30",
+    "old": "S7",
+    "value": "s7",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F31",
+    "old": "XRAY/PHYSICAL/LAB/REGULATORY；S7a取值",
+    "value": "XRAY/PHYSICAL/LAB/REGULATORY；s7a取值",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G31",
+    "old": "S7a",
+    "value": "s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G32",
+    "old": "S7a",
+    "value": "s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G33",
+    "old": "S7a",
+    "value": "s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F34",
+    "old": "进口清关文件提交时间 = S7入场时间",
+    "value": "进口清关文件提交时间 = s7入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G34",
+    "old": "S7",
+    "value": "s7",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F35",
+    "old": "进口放行时间 = S8入场时间",
+    "value": "进口放行时间 = s8入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G35",
+    "old": "S8",
+    "value": "s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F36",
+    "old": "提柜时间 = S9入场时间",
+    "value": "提柜时间 = s9入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G36",
+    "old": "S9",
+    "value": "s9",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G37",
+    "old": "S9",
+    "value": "s9",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G38",
+    "old": "S10-S17",
+    "value": "s10-s17",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G39",
+    "old": "S10",
+    "value": "s10",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F40",
+    "old": "仓库签收时间 = S10入场时间（POD）",
+    "value": "仓库签收时间 = s10入场时间（POD）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G40",
+    "old": "S10",
+    "value": "s10",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F41",
+    "old": "卸货开始时间 = S10a入场时间",
+    "value": "卸货开始时间 = s10a入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G41",
+    "old": "S10a",
+    "value": "s10a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F42",
+    "old": "实收件数；与应收比对触发 S10b",
+    "value": "实收件数；与应收比对触发 s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G42",
+    "old": "S10a",
+    "value": "s10a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G43",
+    "old": "S10a",
+    "value": "s10a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F44",
+    "old": "SHORT/OVER/DAMAGED/MIXED；非空=流转S10b",
+    "value": "SHORT/OVER/DAMAGED/MIXED；非空=流转s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G44",
+    "old": "S10b",
+    "value": "s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F45",
+    "old": "上架完成时间 = S11入场时间",
+    "value": "上架完成时间 = s11入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G45",
+    "old": "S11",
+    "value": "s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G46",
+    "old": "S11-S15a",
+    "value": "s11-s15a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F47",
+    "old": "可售数量；=0 且 S11已完成 触发错位#12",
+    "value": "可售数量；=0 且 s11已完成 触发错位#12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G47",
+    "old": "S11",
+    "value": "s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F48",
+    "old": "尾程揽收时间 = S12入场时间",
+    "value": "尾程揽收时间 = s12入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G48",
+    "old": "S12",
+    "value": "s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G49",
+    "old": "S12-S13",
+    "value": "s12-s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G50",
+    "old": "S12-S13",
+    "value": "s12-s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F51",
+    "old": "妥投签收时间 = S13入场时间",
+    "value": "妥投签收时间 = s13入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G51",
+    "old": "S13",
+    "value": "s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G52",
+    "old": "S18",
+    "value": "s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G53",
+    "old": "S19",
+    "value": "费用结算",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G54",
+    "old": "S6-S8",
+    "value": "s6-s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G55",
+    "old": "S9-S18",
+    "value": "s9-s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F56",
+    "old": "当前主节点 S0-S13，冗余列便于查询",
+    "value": "当前主节点 s0-s13，冗余列便于查询",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F57",
+    "old": "异常子状态 S7a/S10a/S10b/S11a/S9a，null=无",
+    "value": "异常子状态 s7a/s10a/s10b/s11a/s13a，null=无",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F65",
+    "old": "生命周期创建时间 = S0入场时间",
+    "value": "生命周期创建时间 = s0入场时间",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G65",
+    "old": "S0",
+    "value": "s0",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A4",
+    "old": "S0",
+    "value": "s0",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G4",
+    "old": "S1",
+    "value": "s1",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A5",
+    "old": "S1",
+    "value": "s1",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G5",
+    "old": "S2",
+    "value": "s2",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A6",
+    "old": "S2",
+    "value": "s2",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G6",
+    "old": "S3",
+    "value": "s3",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A7",
+    "old": "S3",
+    "value": "s3",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G7",
+    "old": "S4",
+    "value": "s4",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A8",
+    "old": "S4",
+    "value": "s4",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G8",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A9",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G9",
+    "old": "S6 / 错位#3",
+    "value": "s6 / 错位#3",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A10",
+    "old": "S6",
+    "value": "s6",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G10",
+    "old": "S7 / 错位#4",
+    "value": "s7 / 错位#4",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A11",
+    "old": "S7",
+    "value": "s7",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G11",
+    "old": "S8 / S7a / 错位#5",
+    "value": "s8 / s7a / 错位#5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A12",
+    "old": "S7a",
+    "value": "s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G12",
+    "old": "S7(恢复) / S8",
+    "value": "s7(恢复) / s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A13",
+    "old": "S8",
+    "value": "s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G13",
+    "old": "S9 / 错位#8",
+    "value": "s9 / 错位#8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A14",
+    "old": "S9",
+    "value": "s9",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G14",
+    "old": "S10 / 错位#9 / S9a",
+    "value": "s10 / 错位#9 / s13a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A15",
+    "old": "S10",
+    "value": "s10",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G15",
+    "old": "S10a / S10b",
+    "value": "s10a / s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A16",
+    "old": "S10a",
+    "value": "s10a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G16",
+    "old": "S10b / S11",
+    "value": "s10b / s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A17",
+    "old": "S10b",
+    "value": "s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G17",
+    "old": "S11 / 退货池",
+    "value": "s11 / 退货池",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A18",
+    "old": "S11",
+    "value": "s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G18",
+    "old": "S11a / S12",
+    "value": "s11a / s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A19",
+    "old": "S11a",
+    "value": "s11a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G19",
+    "old": "S12 / 滞留预警",
+    "value": "s12 / 滞留预警",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A20",
+    "old": "S12",
+    "value": "s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G20",
+    "old": "S13 / S9a",
+    "value": "s13 / s13a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A21",
+    "old": "S13",
+    "value": "s13",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A22",
+    "old": "S9a",
+    "value": "s13a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G22",
+    "old": "S11b(重入池)",
+    "value": "s11b(重入池)",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A23",
+    "old": "S18",
+    "value": "s9a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G23",
+    "old": "S19",
+    "value": "费用结算",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A24",
+    "old": "S19",
+    "value": "费用结算",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G24",
+    "old": "S20",
+    "value": "异常复盘",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A25",
+    "old": "S20",
+    "value": "异常复盘",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "G25",
+    "old": "S21",
+    "value": "归档",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A26",
+    "old": "S21",
+    "value": "归档",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "04_校验流程",
+    "address": "B9",
+    "old": "卸货清点提交(S10a)",
+    "value": "卸货清点提交(s10a)",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "04_校验流程",
+    "address": "D9",
+    "old": "1.delta = actual - expected\n2.delta<0→SHORT; delta>0→OVER; delta=0→进入S11\n3.破损/混货→DAMAGED/MIXED\n4.自动生成差异单 + 拍照证据关联",
+    "value": "1.delta = actual - expected\n2.delta<0→SHORT; delta>0→OVER; delta=0→进入s11\n3.破损/混货→DAMAGED/MIXED\n4.自动生成差异单 + 拍照证据关联",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "04_校验流程",
+    "address": "E9",
+    "old": "S10b 或 S11",
+    "value": "s10b 或 s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "04_校验流程",
+    "address": "F9",
+    "old": "流转S10b并锁定差异件，禁止上架",
+    "value": "流转s10b并锁定差异件，禁止上架",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "05_接口契约",
+    "address": "D4",
+    "old": "container{container_no, current_node:S0, entered_at, version}",
+    "value": "container{container_no, current_node:s0, entered_at, version}",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "05_接口契约",
+    "address": "D9",
+    "old": "{discrepancy_id, target_node:S10b, sellable_locked:true}",
+    "value": "{discrepancy_id, target_node:s10b, sellable_locked:true}",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C4",
+    "old": "S1",
+    "value": "s1",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C5",
+    "old": "S3",
+    "value": "s3",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C6",
+    "old": "S5",
+    "value": "s5",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C7",
+    "old": "S6",
+    "value": "s6",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C8",
+    "old": "S7",
+    "value": "s7",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C9",
+    "old": "S7a",
+    "value": "s7a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C10",
+    "old": "S7",
+    "value": "s7",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C11",
+    "old": "S8",
+    "value": "s8",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C12",
+    "old": "S9",
+    "value": "s9",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C13",
+    "old": "S10",
+    "value": "s10",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C14",
+    "old": "S10b",
+    "value": "s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "H14",
+    "old": "实收≠应收→自动触发S10b",
+    "value": "实收≠应收→自动触发s10b",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C15",
+    "old": "S11",
+    "value": "s11",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C16",
+    "old": "S11a",
+    "value": "s11a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "07_异常体系",
+    "address": "C17",
+    "old": "S12",
+    "value": "s12",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C18",
+    "old": "S0入场",
+    "value": "s0入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C19",
+    "old": "S1入场",
+    "value": "s1入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C20",
+    "old": "S2入场",
+    "value": "s2入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C21",
+    "old": "S3入场",
+    "value": "s3入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C22",
+    "old": "S4入场",
+    "value": "s4入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C23",
+    "old": "S5入场",
+    "value": "s5入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C24",
+    "old": "S6入场",
+    "value": "s6入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C25",
+    "old": "S7入场",
+    "value": "s7入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C26",
+    "old": "S7a入场",
+    "value": "s7a入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C27",
+    "old": "S8入场",
+    "value": "s8入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C28",
+    "old": "S9入场",
+    "value": "s9入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C29",
+    "old": "S10入场",
+    "value": "s10入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C30",
+    "old": "S10a入场",
+    "value": "s10a入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C31",
+    "old": "S10b入场",
+    "value": "s10b入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C32",
+    "old": "S11入场",
+    "value": "s11入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C33",
+    "old": "S11a",
+    "value": "s11a",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C34",
+    "old": "S12入场",
+    "value": "s12入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C35",
+    "old": "S13入场",
+    "value": "s13入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C36",
+    "old": "S9a入场",
+    "value": "s13a入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C37",
+    "old": "S18入场",
+    "value": "s9a入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "08_埋点与看板",
+    "address": "C38",
+    "old": "S19入场",
+    "value": "费用结算入场",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "09_审计与幂等",
+    "address": "B11",
+    "old": "S21归档前校验全链路数据完整性",
+    "value": "归档归档前校验全链路数据完整性",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "10_非功能与配置",
+    "address": "C9",
+    "old": "主节点枚举预留 S22-S30；异常子状态动态追加",
+    "value": "主节点枚举预留 s22-s30；异常子状态动态追加",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "阶段与节点定义",
+    "address": "C15",
+    "old": "s9a",
+    "value": "s9",
+    "reason": "负责人确认：提柜编号为s9"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "阶段与节点定义",
+    "address": "C1",
+    "old": "节点",
+    "value": "节点编号",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "阶段与节点定义",
+    "address": "D1",
+    "old": "节点",
+    "value": "节点名称",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "C23",
+    "old": "=阶段与节点定义!B23",
+    "value": "=阶段与节点定义!B24",
+    "reason": "还箱归属N13，修正错指N12的公式"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "状态机",
+    "address": "B6",
+    "old": "N01 订舱 & 配载",
+    "value": "N02 提箱 & 装箱",
+    "reason": "装箱还场条目误标为N01"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D4",
+    "old": null,
+    "value": "s1a",
+    "reason": "按实际行补齐主节点与子状态，不再合并编号"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D5",
+    "old": null,
+    "value": "s1b",
+    "reason": "按实际行补齐主节点与子状态，不再合并编号"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D6",
+    "old": "s2",
+    "value": "s2a",
+    "reason": "按实际行补齐主节点与子状态，不再合并编号"
+  },
+  {
+    "book": "跨境全链路+颗粒度.xlsx",
+    "sheet": "四维控制面板",
+    "address": "D7",
+    "old": null,
+    "value": "s2",
+    "reason": "按实际行补齐主节点与子状态，不再合并编号"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "A3:M29",
+    "reason": "按26条基准定义重排，补齐三个缺失子节点，保留原规则；增加环节、类型、枚举及溯源"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "00_封面",
+    "address": "B5",
+    "old": "订舱 → 还箱归档（21主节点 + 3异常子状态）",
+    "value": "需求确认至归档：8阶段、14环节、23个有编号节点及3个无编号节点",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "00_封面",
+    "address": "A13",
+    "old": "02_状态机（State Machine）—— 21节点 + 3异常子状态的状态流转与合法性校验",
+    "value": "02_状态机（State Machine）—— 以基准定义对齐阶段、环节、节点及现有流转规则",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "00_封面",
+    "address": "A10",
+    "old": null,
+    "value": "对齐基准：跨境全链路+颗粒度.xlsx「阶段与节点定义」；2026-11-16确认 s9提柜、s9a还箱，费用结算/异常复盘/归档无编号。",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "B56",
+    "old": "enum(21)",
+    "value": "enum",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F56",
+    "old": "当前主节点 s0-s13，冗余列便于查询",
+    "value": "当前节点依据基准定义（23个有编号节点）；费用结算、异常复盘、归档没有节点编号，分别以既有系统枚举标识，不生成S19/S20/S21等编号。",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "F57",
+    "old": "异常子状态 s7a/s10a/s10b/s11a/s13a，null=无",
+    "value": "子状态分类以基准节点类型为准：s1a/s1b/s2a/s7a/s10a/s10b/s11/s11a/s13a；s9a为还箱，不是退货或异常子状态；null=无。",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G38",
+    "old": "s10-s17",
+    "value": "s10 / s10a / s10b / s11 / s11a / s12 / s13 / s13a（原s17无基准定义，原关联终点待核）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G46",
+    "old": "s11-s15a",
+    "value": "s11 / s11a / s12 / s13 / s13a（原s15a无基准定义，原关联终点待核）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G6",
+    "old": "s3-s9a",
+    "value": "s3 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G8",
+    "old": "s1-s9a",
+    "value": "s1 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G10",
+    "old": "s1-s9a",
+    "value": "s1 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G14",
+    "old": "s1-s9a",
+    "value": "s1 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G15",
+    "old": "s0-s9a",
+    "value": "s0 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G16",
+    "old": "s2-s9a",
+    "value": "s2 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G17",
+    "old": "s1-s9a",
+    "value": "s1 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G20",
+    "old": "s2-s9a",
+    "value": "s2 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G27",
+    "old": "s9-s9a",
+    "value": "s9 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G29",
+    "old": "s9-s9a",
+    "value": "s9 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "01_字段字典",
+    "address": "G55",
+    "old": "s9-s9a",
+    "value": "s9 至 s9a（业务范围，非编号大小顺序）",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "10_非功能与配置",
+    "address": "C9",
+    "old": "主节点枚举预留 s22-s30；异常子状态动态追加",
+    "value": "当前节点编号与名称严格引用基准表；新增中转/海铁等节点或枚举仅为候选，需另行定案；不得将S22-S30占位当作已定义节点。",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "09_审计与幂等",
+    "address": "C8",
+    "old": "状态变更前校验 target_node 合法且 > current_node（异常子状态除外）",
+    "value": "状态变更按受控合法转换表校验，不按节点编号大小或字符串顺序比较；迟到事件不得回退已完成节点，异常恢复按既有合法转换处理；无编号节点使用基准既有系统枚举标识。",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N3",
+    "old": null,
+    "value": "原规则待核事项",
+    "reason": "编号名称对齐"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N6",
+    "old": null,
+    "value": "基准有定义；原PRD缺流转、事件和SLA，待补充。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N7",
+    "old": null,
+    "value": "基准有定义；原PRD缺流转、事件和SLA，待补充。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N8",
+    "old": null,
+    "value": "基准有定义；原PRD缺流转、事件和SLA，待补充。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N9",
+    "old": null,
+    "value": "原PRD入场为空柜提箱、封号待生成；与装柜封柜的时间边界待核，未静默改写。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N11",
+    "old": null,
+    "value": "基准名称含开船，货柜状态仍为待开船；实际开船与s5的边界待核。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N17",
+    "old": null,
+    "value": "原PRD下一状态含退货分支；是否适用于港后转运对象需核对，保留原意。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N24",
+    "old": null,
+    "value": "原PRD将妥投标终态；与后续退货、结算、归档的对象边界待核。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  },
+  {
+    "book": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "sheet": "02_状态机",
+    "address": "N25",
+    "old": null,
+    "value": "原PRD重入池目标s11b无基准定义，标为待定；基准系统枚举空白，未编造。",
+    "reason": "保留原业务规则并显式标注定义差距"
+  }
+]

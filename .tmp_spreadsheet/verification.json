@@ -1,0 +1,3127 @@
+[
+  {
+    "file": "跨境全链路+颗粒度.xlsx",
+    "changed_cells": 56,
+    "changed_parts": [
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet4.xml",
+      "xl/worksheets/sheet6.xml"
+    ],
+    "changes": [
+      {
+        "sheet": "阶段与节点定义",
+        "cell": "C1",
+        "before": "节点",
+        "after": "节点编号"
+      },
+      {
+        "sheet": "阶段与节点定义",
+        "cell": "D1",
+        "before": "节点",
+        "after": "节点名称"
+      },
+      {
+        "sheet": "阶段与节点定义",
+        "cell": "C15",
+        "before": "S9a",
+        "after": "s9"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D2",
+        "before": "S0",
+        "after": "s0"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J2",
+        "before": "S0​ 销售：\"要发货了\" / 计划：\"排一下船期\" / 你：\"需求已录入，等SO\"",
+        "after": "s0​ 销售：\"要发货了\" / 计划：\"排一下船期\" / 你：\"需求已录入，等SO\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D3",
+        "before": "S1",
+        "after": "s1"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J3",
+        "before": "S1​ 货代：\"舱位确认了\" / 船东：\"已放舱\" / 你：\"截关日X月X日，倒计时启动\"",
+        "after": "s1​ 货代：\"舱位确认了\" / 船东：\"已放舱\" / 你：\"截关日X月X日，倒计时启动\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D4",
+        "before": null,
+        "after": "s1a"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D5",
+        "before": null,
+        "after": "s1b"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D6",
+        "before": "S2",
+        "after": "s2a"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D7",
+        "before": null,
+        "after": "s2"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J7",
+        "before": "S2​ 仓库：\"装好了\" / 车队：\"已封柜\" / 你：\"柜号XXX，封号XXX，待进港\"",
+        "after": "s2​ 仓库：\"装好了\" / 车队：\"已封柜\" / 你：\"柜号XXX，封号XXX，待进港\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D8",
+        "before": "S3",
+        "after": "s3"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J8",
+        "before": "S3​ 报关行：\"已申报\" / 码头：\"已收柜\" / 你：\"申报中，等放行\"",
+        "after": "s3​ 报关行：\"已申报\" / 码头：\"已收柜\" / 你：\"申报中，等放行\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D9",
+        "before": "S4",
+        "after": "s4"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D10",
+        "before": "S5",
+        "after": "s5"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D11",
+        "before": "S6",
+        "after": "s6"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J11",
+        "before": "S6​ 船东：\"已到港\" / 货代：\"船靠了\" / 你：\"到港，免堆期从今日算，倒计时X天\"",
+        "after": "s6​ 船东：\"已到港\" / 货代：\"船靠了\" / 你：\"到港，免堆期从今日算，倒计时X天\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D12",
+        "before": "S7",
+        "after": "s7"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J12",
+        "before": "S7​ 清关行：\"在清\" / 你：\"清关处理中，SLA 2-3天\"",
+        "after": "s7​ 清关行：\"在清\" / 你：\"清关处理中，SLA 2-3天\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D13",
+        "before": "S7a",
+        "after": "s7a"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D14",
+        "before": "S8",
+        "after": "s8"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J14",
+        "before": "S8​ 清关行：\"已放行\" / 你：\"可提柜，提柜窗口X天\"",
+        "after": "s8​ 清关行：\"已放行\" / 你：\"可提柜，提柜窗口X天\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D15",
+        "before": "S9",
+        "after": "s9"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J15",
+        "before": "S9​ 车队：\"已提柜\" / 你：\"运输中，预计X日到仓\"",
+        "after": "s9​ 车队：\"已提柜\" / 你：\"运输中，预计X日到仓\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D16",
+        "before": "S10",
+        "after": "s10"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J16",
+        "before": "S10​ 仓库：\"已收货\" / 你：\"收货完成，待上架\"",
+        "after": "s10​ 仓库：\"已收货\" / 你：\"收货完成，待上架\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D17",
+        "before": "S10a",
+        "after": "s10a"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D18",
+        "before": "S10b",
+        "after": "s10b"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D19",
+        "before": "S11",
+        "after": "s11"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J19",
+        "before": "S11​ 仓库：\"已上架\" / 平台：\"库存可用\" / 你：\"可售状态，库存X件\"",
+        "after": "s11​ 仓库：\"已上架\" / 平台：\"库存可用\" / 你：\"可售状态，库存X件\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D20",
+        "before": "S11a",
+        "after": "s11a"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D21",
+        "before": "S12",
+        "after": "s12"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J21",
+        "before": "S12​ 尾程商：\"已揽收\" / 你：\"派送中，追踪号XXX\"",
+        "after": "s12​ 尾程商：\"已揽收\" / 你：\"派送中，追踪号XXX\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D22",
+        "before": "S13",
+        "after": "s13"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "J22",
+        "before": "S13​ 尾程商：\"妥投\" / 平台：\"已送达\" / 你：\"履约完成\"",
+        "after": "s13​ 尾程商：\"妥投\" / 平台：\"已送达\" / 你：\"履约完成\""
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "C23",
+        "before": "=阶段与节点定义!B23",
+        "after": "=阶段与节点定义!B24"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "D23",
+        "before": "S9a",
+        "after": "s9a"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "F30",
+        "before": "S6到港 → S8提柜",
+        "after": "s6到港 → s8提柜"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "F31",
+        "before": "S9提柜 → 还箱",
+        "after": "s9提柜 → 还箱"
+      },
+      {
+        "sheet": "四维控制面板",
+        "cell": "E42",
+        "before": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → S8 → S9 → S10 → S11 → S12 → S13",
+        "after": "s0 → s1 → s2 → s3 → s4 → s5 → s6 → s7 → s8 → s9 → s10 → s11 → s12 → s13"
+      },
+      {
+        "sheet": "状态机",
+        "cell": "B6",
+        "before": "N01 订舱 & 配载",
+        "after": "N02 提箱 & 装箱"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C2",
+        "before": "S1 订舱完成，等装箱",
+        "after": "s1 订舱完成，等装箱"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C3",
+        "before": "S3 已进港",
+        "after": "s3 已进港"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C4",
+        "before": "S5 在途",
+        "after": "s5 在途"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C5",
+        "before": "S6 到港",
+        "after": "s6 到港"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C6",
+        "before": "S7 清关中",
+        "after": "s7 清关中"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C7",
+        "before": "S7a 查验场",
+        "after": "s7a 查验场"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C8",
+        "before": "S7 清关未放行",
+        "after": "s7 清关未放行"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C9",
+        "before": "S8 已放行，待提",
+        "after": "s8 已放行，待提"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C10",
+        "before": "S9 已提柜，在途",
+        "after": "s9 已提柜，在途"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C11",
+        "before": "S10 已送仓",
+        "after": "s10 已送仓"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C12",
+        "before": "S10b",
+        "after": "s10b"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C13",
+        "before": "S11 完成",
+        "after": "s11 完成"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C14",
+        "before": "S11a",
+        "after": "s11a"
+      },
+      {
+        "sheet": "14个错位场景全景",
+        "cell": "C15",
+        "before": "S12→S13",
+        "after": "s12→s13"
+      }
+    ]
+  },
+  {
+    "file": "跨境物流全链路规则引擎_PRD_v10.xlsx",
+    "changed_cells": 460,
+    "changed_parts": [
+      "xl/worksheets/sheet1.xml",
+      "xl/worksheets/sheet2.xml",
+      "xl/worksheets/sheet3.xml",
+      "xl/worksheets/sheet5.xml",
+      "xl/worksheets/sheet6.xml",
+      "xl/worksheets/sheet8.xml",
+      "xl/worksheets/sheet9.xml",
+      "xl/worksheets/sheet10.xml",
+      "xl/worksheets/sheet11.xml"
+    ],
+    "changes": [
+      {
+        "sheet": "00_封面",
+        "cell": "B5",
+        "before": "订舱 → 还箱归档（21主节点 + 3异常子状态）",
+        "after": "需求确认至归档：8阶段、14环节、23个有编号节点及3个无编号节点"
+      },
+      {
+        "sheet": "00_封面",
+        "cell": "A10",
+        "before": null,
+        "after": "对齐基准：跨境全链路+颗粒度.xlsx「阶段与节点定义」；2026-11-16确认 s9提柜、s9a还箱，费用结算/异常复盘/归档无编号。"
+      },
+      {
+        "sheet": "00_封面",
+        "cell": "A13",
+        "before": "02_状态机（State Machine）—— 21节点 + 3异常子状态的状态流转与合法性校验",
+        "after": "02_状态机（State Machine）—— 以基准定义对齐阶段、环节、节点及现有流转规则"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F5",
+        "before": "订舱号，S1产生",
+        "after": "订舱号，s1产生"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G5",
+        "before": "S1-S13",
+        "after": "s1-s13"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G6",
+        "before": "S3-S18",
+        "after": "s3 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G7",
+        "before": "S1-S8",
+        "after": "s1-s8"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G8",
+        "before": "S1-S18",
+        "after": "s1 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G9",
+        "before": "S1-S4",
+        "after": "s1-s4"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G10",
+        "before": "S1-S18",
+        "after": "s1 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G11",
+        "before": "S5-S8",
+        "after": "s5-s8"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G12",
+        "before": "S5",
+        "after": "s5"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G13",
+        "before": "S5",
+        "after": "s5"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G14",
+        "before": "S1-S18",
+        "after": "s1 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G15",
+        "before": "S0-S18",
+        "after": "s0 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G16",
+        "before": "S2-S18",
+        "after": "s2 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G17",
+        "before": "S1-S18",
+        "after": "s1 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G18",
+        "before": "S1-S12",
+        "after": "s1-s12"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G19",
+        "before": "S1-S12",
+        "after": "s1-s12"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F20",
+        "before": "铅封号，S2生成；差异判定依据之一",
+        "after": "铅封号，s2生成；差异判定依据之一"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G20",
+        "before": "S2-S18",
+        "after": "s2 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F21",
+        "before": "装柜完成时间 = S2入场时间",
+        "after": "装柜完成时间 = s2入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G21",
+        "before": "S2",
+        "after": "s2"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F22",
+        "before": "出口报关提交时间 = S3入场时间",
+        "after": "出口报关提交时间 = s3入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G22",
+        "before": "S3",
+        "after": "s3"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G23",
+        "before": "S4",
+        "after": "s4"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F24",
+        "before": "实际开船时间 = S5入场时间；非空才允许流转",
+        "after": "实际开船时间 = s5入场时间；非空才允许流转"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G24",
+        "before": "S5",
+        "after": "s5"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F25",
+        "before": "实际到港时间 = S6入场时间",
+        "after": "实际到港时间 = s6入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G25",
+        "before": "S6",
+        "after": "s6"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F26",
+        "before": "免堆期天数；S6入场起算",
+        "after": "免堆期天数；s6入场起算"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G26",
+        "before": "S6-S8",
+        "after": "s6-s8"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F27",
+        "before": "免用箱天数；S9入场起算",
+        "after": "免用箱天数；s9入场起算"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G27",
+        "before": "S9-S18",
+        "after": "s9 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G28",
+        "before": "S6-S8",
+        "after": "s6-s8"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G29",
+        "before": "S9-S18",
+        "after": "s9 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F30",
+        "before": "是否查验扣留，默认 false；true 时流转 S7a",
+        "after": "是否查验扣留，默认 false；true 时流转 s7a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G30",
+        "before": "S7",
+        "after": "s7"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F31",
+        "before": "XRAY/PHYSICAL/LAB/REGULATORY；S7a取值",
+        "after": "XRAY/PHYSICAL/LAB/REGULATORY；s7a取值"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G31",
+        "before": "S7a",
+        "after": "s7a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G32",
+        "before": "S7a",
+        "after": "s7a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G33",
+        "before": "S7a",
+        "after": "s7a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F34",
+        "before": "进口清关文件提交时间 = S7入场时间",
+        "after": "进口清关文件提交时间 = s7入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G34",
+        "before": "S7",
+        "after": "s7"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F35",
+        "before": "进口放行时间 = S8入场时间",
+        "after": "进口放行时间 = s8入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G35",
+        "before": "S8",
+        "after": "s8"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F36",
+        "before": "提柜时间 = S9入场时间",
+        "after": "提柜时间 = s9入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G36",
+        "before": "S9",
+        "after": "s9"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G37",
+        "before": "S9",
+        "after": "s9"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G38",
+        "before": "S10-S17",
+        "after": "s10 / s10a / s10b / s11 / s11a / s12 / s13 / s13a（原s17无基准定义，原关联终点待核）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G39",
+        "before": "S10",
+        "after": "s10"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F40",
+        "before": "仓库签收时间 = S10入场时间（POD）",
+        "after": "仓库签收时间 = s10入场时间（POD）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G40",
+        "before": "S10",
+        "after": "s10"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F41",
+        "before": "卸货开始时间 = S10a入场时间",
+        "after": "卸货开始时间 = s10a入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G41",
+        "before": "S10a",
+        "after": "s10a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F42",
+        "before": "实收件数；与应收比对触发 S10b",
+        "after": "实收件数；与应收比对触发 s10b"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G42",
+        "before": "S10a",
+        "after": "s10a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G43",
+        "before": "S10a",
+        "after": "s10a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F44",
+        "before": "SHORT/OVER/DAMAGED/MIXED；非空=流转S10b",
+        "after": "SHORT/OVER/DAMAGED/MIXED；非空=流转s10b"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G44",
+        "before": "S10b",
+        "after": "s10b"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F45",
+        "before": "上架完成时间 = S11入场时间",
+        "after": "上架完成时间 = s11入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G45",
+        "before": "S11",
+        "after": "s11"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G46",
+        "before": "S11-S15a",
+        "after": "s11 / s11a / s12 / s13 / s13a（原s15a无基准定义，原关联终点待核）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F47",
+        "before": "可售数量；=0 且 S11已完成 触发错位#12",
+        "after": "可售数量；=0 且 s11已完成 触发错位#12"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G47",
+        "before": "S11",
+        "after": "s11"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F48",
+        "before": "尾程揽收时间 = S12入场时间",
+        "after": "尾程揽收时间 = s12入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G48",
+        "before": "S12",
+        "after": "s12"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G49",
+        "before": "S12-S13",
+        "after": "s12-s13"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G50",
+        "before": "S12-S13",
+        "after": "s12-s13"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F51",
+        "before": "妥投签收时间 = S13入场时间",
+        "after": "妥投签收时间 = s13入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G51",
+        "before": "S13",
+        "after": "s13"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G52",
+        "before": "S18",
+        "after": "s9a"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G53",
+        "before": "S19",
+        "after": "费用结算"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G54",
+        "before": "S6-S8",
+        "after": "s6-s8"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G55",
+        "before": "S9-S18",
+        "after": "s9 至 s9a（业务范围，非编号大小顺序）"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "B56",
+        "before": "enum(21)",
+        "after": "enum"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F56",
+        "before": "当前主节点 S0-S13，冗余列便于查询",
+        "after": "当前节点依据基准定义（23个有编号节点）；费用结算、异常复盘、归档没有节点编号，分别以既有系统枚举标识，不生成S19/S20/S21等编号。"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F57",
+        "before": "异常子状态 S7a/S10a/S10b/S11a/S9a，null=无",
+        "after": "子状态分类以基准节点类型为准：s1a/s1b/s2a/s7a/s10a/s10b/s11/s11a/s13a；s9a为还箱，不是退货或异常子状态；null=无。"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "F65",
+        "before": "生命周期创建时间 = S0入场时间",
+        "after": "生命周期创建时间 = s0入场时间"
+      },
+      {
+        "sheet": "01_字段字典",
+        "cell": "G65",
+        "before": "S0",
+        "after": "s0"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A2",
+        "before": null,
+        "after": "编号与名称以基准表为准；空白编号表示无编号。新增定义未擅自补造流转；入场/出场规则与编号顺序分离。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A3",
+        "before": "节点",
+        "after": "节点编号"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J3",
+        "before": null,
+        "after": "环节"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K3",
+        "before": null,
+        "after": "节点类型"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L3",
+        "before": null,
+        "after": "系统枚举（基准原文）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M3",
+        "before": null,
+        "after": "定义来源"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N3",
+        "before": null,
+        "after": "原规则待核事项"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A4",
+        "before": "S0",
+        "after": "s0"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B4",
+        "before": "待订舱",
+        "after": "需求确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C4",
+        "before": "0.需求",
+        "after": "阶段0：出运需求"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G4",
+        "before": "S1",
+        "after": "s1"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J4",
+        "before": null,
+        "after": "N00 出运计划"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K4",
+        "before": null,
+        "after": "END"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L4",
+        "before": null,
+        "after": "S0_PENDING_BOOKING"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M4",
+        "before": null,
+        "after": "阶段与节点定义!A2:H2"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A5",
+        "before": "S1",
+        "after": "s1"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C5",
+        "before": "1.订舱提箱",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G5",
+        "before": "S2",
+        "after": "s2"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J5",
+        "before": null,
+        "after": "N01 订舱 & 配载"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K5",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L5",
+        "before": null,
+        "after": "S1_BOOKING_CONFIRMED"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M5",
+        "before": null,
+        "after": "阶段与节点定义!A3:H3"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A6",
+        "before": "S2",
+        "after": "s1a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B6",
+        "before": "提箱封柜",
+        "after": "提单确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C6",
+        "before": "2.装柜出运",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D6",
+        "before": "空柜提箱回传",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E6",
+        "before": "container_no非空；seal_no待生成",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F6",
+        "before": "装柜完成+封号回传",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G6",
+        "before": "S3",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H6",
+        "before": "装柜8h内",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I6",
+        "before": "封号+装箱单+毛重三重一致",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J6",
+        "before": null,
+        "after": "N01 订舱 & 配载"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K6",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M6",
+        "before": null,
+        "after": "阶段与节点定义!A4:H4"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N6",
+        "before": null,
+        "after": "基准有定义；原PRD缺流转、事件和SLA，待补充。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A7",
+        "before": "S3",
+        "after": "s1b"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B7",
+        "before": "报关出口",
+        "after": "提箱"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C7",
+        "before": "2.装柜出运",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D7",
+        "before": "报关单提交",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E7",
+        "before": "三件套（发票/箱单/提单）五维一致；HS已归类",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F7",
+        "before": "海关放行回执",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G7",
+        "before": "S4",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H7",
+        "before": "1工作日",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I7",
+        "before": "海关放行条 + 报关行系统状态",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J7",
+        "before": null,
+        "after": "N01 订舱 & 配载"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K7",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M7",
+        "before": null,
+        "after": "阶段与节点定义!A5:H5"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N7",
+        "before": null,
+        "after": "基准有定义；原PRD缺流转、事件和SLA，待补充。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A8",
+        "before": "S4",
+        "after": "s2a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B8",
+        "before": "已放行待开船",
+        "after": "拖车到场"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C8",
+        "before": "2.装柜出运",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D8",
+        "before": "出口放行确认",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E8",
+        "before": "customs_released_at非空",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F8",
+        "before": "ETD实际开船回传",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G8",
+        "before": "S5",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H8",
+        "before": "截关前48h进港",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I8",
+        "before": "船东实际开船时间非空",
+        "after": "待补充（基准仅定义节点）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J8",
+        "before": null,
+        "after": "N02 提箱 & 装箱"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K8",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M8",
+        "before": null,
+        "after": "阶段与节点定义!A6:H6"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N8",
+        "before": null,
+        "after": "基准有定义；原PRD缺流转、事件和SLA，待补充。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A9",
+        "before": "S5",
+        "after": "s2"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B9",
+        "before": "海运在途",
+        "after": "装柜封柜"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C9",
+        "before": "3.海运",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D9",
+        "before": "ETD回传（柜在船上）",
+        "after": "空柜提箱回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E9",
+        "before": "vessel/voyage非空；ETA已写入",
+        "after": "container_no非空；seal_no待生成"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F9",
+        "before": "ATA实际到港回传",
+        "after": "装柜完成+封号回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G9",
+        "before": "S6 / 错位#3",
+        "after": "s3"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H9",
+        "before": "航线基准",
+        "after": "装柜8h内"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I9",
+        "before": "船东tracker ATA非空",
+        "after": "封号+装箱单+毛重三重一致"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J9",
+        "before": null,
+        "after": "N02 提箱 & 装箱"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K9",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L9",
+        "before": null,
+        "after": "S2_EQUIPMENT_PICKUP"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M9",
+        "before": null,
+        "after": "阶段与节点定义!A7:H7"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N9",
+        "before": null,
+        "after": "原PRD入场为空柜提箱、封号待生成；与装柜封柜的时间边界待核，未静默改写。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A10",
+        "before": "S6",
+        "after": "s3"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B10",
+        "before": "到港待清",
+        "after": "报关出口"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C10",
+        "before": "4.到港清关",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D10",
+        "before": "ATA回传",
+        "after": "报关单提交"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E10",
+        "before": "free_demurrage_days>0；免堆期倒计时启动",
+        "after": "三件套（发票/箱单/提单）五维一致；HS已归类"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F10",
+        "before": "清关文件提交",
+        "after": "海关放行回执"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G10",
+        "before": "S7 / 错位#4",
+        "after": "s4"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H10",
+        "before": "到港当日",
+        "after": "1工作日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I10",
+        "before": "ATA + 目的港码头确认",
+        "after": "海关放行条 + 报关行系统状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J10",
+        "before": null,
+        "after": "N03 报关 & 放行"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K10",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L10",
+        "before": null,
+        "after": "S3_CUSTOMS_DECLARATION"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M10",
+        "before": null,
+        "after": "阶段与节点定义!A8:H8"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A11",
+        "before": "S7",
+        "after": "s4"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B11",
+        "before": "清关中",
+        "after": "放行开船"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C11",
+        "before": "4.到港清关",
+        "after": "阶段一：头程出港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D11",
+        "before": "清关文件提交",
+        "after": "出口放行确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E11",
+        "before": "country_rules全字段校验通过；hold_flag=false",
+        "after": "customs_released_at非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F11",
+        "before": "海关放行",
+        "after": "ETD实际开船回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G11",
+        "before": "S8 / S7a / 错位#5",
+        "after": "s5"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H11",
+        "before": "普货2-3工作日",
+        "after": "截关前48h进港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I11",
+        "before": "海关放行状态 + 放行条",
+        "after": "船东实际开船时间非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J11",
+        "before": null,
+        "after": "N03 报关 & 放行"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K11",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L11",
+        "before": null,
+        "after": "S4_SAILING → S5_IN_TRANSIT"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M11",
+        "before": null,
+        "after": "阶段与节点定义!A9:H9"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N11",
+        "before": null,
+        "after": "基准名称含开船，货柜状态仍为待开船；实际开船与s5的边界待核。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A12",
+        "before": "S7a",
+        "after": "s5"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B12",
+        "before": "查验监管",
+        "after": "海运在途"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C12",
+        "before": "4.异常",
+        "after": "阶段二：海运在途"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D12",
+        "before": "hold_flag=true 或 监管锁定",
+        "after": "ETD回传（柜在船上）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E12",
+        "before": "hold_type已赋值；hold_started_at已记录",
+        "after": "vessel/voyage非空；ETA已写入"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F12",
+        "before": "查验完成 + 监管全部关闭",
+        "after": "ATA实际到港回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G12",
+        "before": "S7(恢复) / S8",
+        "after": "s6 / 错位#3"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H12",
+        "before": "X光≤2/开箱≤5/实验≤15",
+        "after": "航线基准"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I12",
+        "before": "查验场结案 + FDA/CPSC等全部关闭",
+        "after": "船东tracker ATA非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J12",
+        "before": null,
+        "after": "N04 海运/空运在途"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K12",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L12",
+        "before": null,
+        "after": "S5_IN_TRANSIT"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M12",
+        "before": null,
+        "after": "阶段与节点定义!A10:H10"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A13",
+        "before": "S8",
+        "after": "s6"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B13",
+        "before": "放行提柜",
+        "after": "到港"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C13",
+        "before": "4.到港清关",
+        "after": "阶段三：到港清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D13",
+        "before": "进口放行确认",
+        "after": "ATA回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E13",
+        "before": "所有监管机构关闭；free_time余量>0",
+        "after": "free_demurrage_days>0；免堆期倒计时启动"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F13",
+        "before": "车队提柜回传",
+        "after": "清关文件提交"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G13",
+        "before": "S9 / 错位#8",
+        "after": "s7 / 错位#4"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H13",
+        "before": "放行后24h",
+        "after": "到港当日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I13",
+        "before": "码头提柜确认 + 柜号校验",
+        "after": "ATA + 目的港码头确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J13",
+        "before": null,
+        "after": "N05 预申报"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K13",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L13",
+        "before": null,
+        "after": "S6_ARRIVED_PENDING_CLEARANCE"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M13",
+        "before": null,
+        "after": "阶段与节点定义!A11:H11"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A14",
+        "before": "S9",
+        "after": "s7"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B14",
+        "before": "已提柜在途",
+        "after": "清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C14",
+        "before": "5.提柜派送",
+        "after": "阶段三：到港清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D14",
+        "before": "提柜回传（免用箱启动）",
+        "after": "清关文件提交"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E14",
+        "before": "drayage_started_at非空；fc_appointment_slot已约",
+        "after": "country_rules全字段校验通过；hold_flag=false"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F14",
+        "before": "到仓签收POD",
+        "after": "海关放行"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G14",
+        "before": "S10 / 错位#9 / S9a",
+        "after": "s8 / s7a / 错位#5"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H14",
+        "before": "提柜后24-48h到仓",
+        "after": "普货2-3工作日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I14",
+        "before": "WMS签收POD + 封号完好",
+        "after": "海关放行状态 + 放行条"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J14",
+        "before": null,
+        "after": "N06 正式清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K14",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L14",
+        "before": null,
+        "after": "S7_CUSTOMS_CLEARANCE"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M14",
+        "before": null,
+        "after": "阶段与节点定义!A12:H12"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A15",
+        "before": "S10",
+        "after": "s7a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B15",
+        "before": "已送仓待卸",
+        "after": "查验(异常)"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C15",
+        "before": "5.提柜派送",
+        "after": "阶段三：到港清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D15",
+        "before": "POD回传",
+        "after": "hold_flag=true 或 监管锁定"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E15",
+        "before": "fc_received_at非空",
+        "after": "hold_type已赋值；hold_started_at已记录"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F15",
+        "before": "卸货开始",
+        "after": "查验完成 + 监管全部关闭"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G15",
+        "before": "S10a / S10b",
+        "after": "s7(恢复) / s8"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H15",
+        "before": "到仓当日",
+        "after": "X光≤2/开箱≤5/实验≤15"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I15",
+        "before": "WMS收货单 + 系统货态变更",
+        "after": "查验场结案 + FDA/CPSC等全部关闭"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J15",
+        "before": null,
+        "after": "N06 正式清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K15",
+        "before": null,
+        "after": "子状态/异常"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L15",
+        "before": null,
+        "after": "S7A_INSPECTION_HOLD"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M15",
+        "before": null,
+        "after": "阶段与节点定义!A13:H13"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A16",
+        "before": "S10a",
+        "after": "s8"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B16",
+        "before": "卸货清点",
+        "after": "放行提柜"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C16",
+        "before": "5.子状态",
+        "after": "阶段三：到港清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D16",
+        "before": "卸货开始回传",
+        "after": "进口放行确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E16",
+        "before": "unloading_started_at非空",
+        "after": "所有监管机构关闭；free_time余量>0"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F16",
+        "before": "清点完成",
+        "after": "车队提柜回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G16",
+        "before": "S10b / S11",
+        "after": "s9 / 错位#8"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H16",
+        "before": "24h内卸完",
+        "after": "放行后24h"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I16",
+        "before": "WMS扫码实收 + 逐件比对",
+        "after": "码头提柜确认 + 柜号校验"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J16",
+        "before": null,
+        "after": "N06 正式清关"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K16",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L16",
+        "before": null,
+        "after": "S8_RELEASED_FOR_PICKUP"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M16",
+        "before": null,
+        "after": "阶段与节点定义!A14:H14"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A17",
+        "before": "S10b",
+        "after": "s9"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B17",
+        "before": "短少破损确认",
+        "after": "提柜"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C17",
+        "before": "5.异常",
+        "after": "阶段四：港后转运"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D17",
+        "before": "实收≠应收 或 破损上报",
+        "after": "提柜回传（免用箱启动）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E17",
+        "before": "discrepancy_type已赋值；照片证据已上传",
+        "after": "drayage_started_at非空；fc_appointment_slot已约"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F17",
+        "before": "差异定责完成",
+        "after": "到仓签收POD"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G17",
+        "before": "S11 / 退货池",
+        "after": "s10 / 错位#9 / s13a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H17",
+        "before": "清点当日",
+        "after": "提柜后24-48h到仓"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I17",
+        "before": "差异单 + 封号比对 + 责任方",
+        "after": "WMS签收POD + 封号完好"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J17",
+        "before": null,
+        "after": "N07 拖卡"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K17",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L17",
+        "before": null,
+        "after": "S9_IN_DRAYAGE"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M17",
+        "before": null,
+        "after": "阶段与节点定义!A15:H15"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N17",
+        "before": null,
+        "after": "原PRD下一状态含退货分支；是否适用于港后转运对象需核对，保留原意。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A18",
+        "before": "S11",
+        "after": "s10"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B18",
+        "before": "上架分池",
+        "after": "送仓签收"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C18",
+        "before": "5.提柜派送",
+        "after": "阶段五：海外仓入仓"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D18",
+        "before": "上架完成回传",
+        "after": "POD回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E18",
+        "before": "inventory_pool已赋值；sellable_qty≥0",
+        "after": "fc_received_at非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F18",
+        "before": "库存池生效",
+        "after": "卸货开始"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G18",
+        "before": "S11a / S12",
+        "after": "s10a / s10b"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H18",
+        "before": "收货后24h",
+        "after": "到仓当日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I18",
+        "before": "WMS上架记录 + 分池标签校验",
+        "after": "WMS收货单 + 系统货态变更"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J18",
+        "before": null,
+        "after": "N08 送仓 & 预约"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K18",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L18",
+        "before": null,
+        "after": "S10_AT_FC_PENDING_UNLOAD"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M18",
+        "before": null,
+        "after": "阶段与节点定义!A16:H16"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A19",
+        "before": "S11a",
+        "after": "s10a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B19",
+        "before": "库存流转",
+        "after": "卸货清点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C19",
+        "before": "5.子状态",
+        "after": "阶段五：海外仓入仓"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D19",
+        "before": "分池状态变更",
+        "after": "卸货开始回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E19",
+        "before": "原池与目标池均为合法枚举",
+        "after": "unloading_started_at非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F19",
+        "before": "池状态稳定",
+        "after": "清点完成"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G19",
+        "before": "S12 / 滞留预警",
+        "after": "s10b / s11"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H19",
+        "before": "滞留超7天预警",
+        "after": "24h内卸完"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I19",
+        "before": "WMS库存台账变更日志",
+        "after": "WMS扫码实收 + 逐件比对"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J19",
+        "before": null,
+        "after": "N09 收货 & 上架"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K19",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L19",
+        "before": null,
+        "after": "S10A_UNLOADING_VERIFICATION"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M19",
+        "before": null,
+        "after": "阶段与节点定义!A17:H17"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A20",
+        "before": "S12",
+        "after": "s10b"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B20",
+        "before": "尾程出库",
+        "after": "短少破损确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C20",
+        "before": "6.还箱收尾",
+        "after": "阶段五：海外仓入仓"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D20",
+        "before": "尾程商揽收回传",
+        "after": "实收≠应收 或 破损上报"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E20",
+        "before": "tracking_no非空；lastmile_carrier非空",
+        "after": "discrepancy_type已赋值；照片证据已上传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F20",
+        "before": "妥投POD",
+        "after": "差异定责完成"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G20",
+        "before": "S13 / S9a",
+        "after": "s11 / 退货池"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H20",
+        "before": "订单触发24h内",
+        "after": "清点当日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I20",
+        "before": "尾程商API首扫 + tracking",
+        "after": "差异单 + 封号比对 + 责任方"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J20",
+        "before": null,
+        "after": "N09 收货 & 上架"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K20",
+        "before": null,
+        "after": "子状态/异常"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L20",
+        "before": null,
+        "after": "S10B_SHORTAGE_DAMAGE"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M20",
+        "before": null,
+        "after": "阶段与节点定义!A18:H18"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A21",
+        "before": "S13",
+        "after": "s11"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B21",
+        "before": "妥投完成",
+        "after": "上架分池"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C21",
+        "before": "6.履约",
+        "after": "阶段五：海外仓入仓"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D21",
+        "before": "POD签收回传",
+        "after": "上架完成回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E21",
+        "before": "pod_confirmed_at非空",
+        "after": "inventory_pool已赋值；sellable_qty≥0"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F21",
+        "before": "生命周期关闭",
+        "after": "库存池生效"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G21",
+        "before": "（终态）",
+        "after": "s11a / s12"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H21",
+        "before": "—",
+        "after": "收货后24h"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I21",
+        "before": "签收凭证 + 妥投状态",
+        "after": "WMS上架记录 + 分池标签校验"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J21",
+        "before": null,
+        "after": "N09 收货 & 上架"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K21",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L21",
+        "before": null,
+        "after": "S11_RECEIVING_PUTAWAY"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M21",
+        "before": null,
+        "after": "阶段与节点定义!A19:H19"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A22",
+        "before": "S9a",
+        "after": "s11a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B22",
+        "before": "退货逆向",
+        "after": "库存流转"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C22",
+        "before": "6.逆向",
+        "after": "阶段五：海外仓入仓"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D22",
+        "before": "派送失败/拒收/自提超期",
+        "after": "分池状态变更"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E22",
+        "before": "return_reason已记录",
+        "after": "原池与目标池均为合法枚举"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F22",
+        "before": "退回仓收货",
+        "after": "池状态稳定"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G22",
+        "before": "S11b(重入池)",
+        "after": "s12 / 滞留预警"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H22",
+        "before": "48h内重投",
+        "after": "滞留超7天预警"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I22",
+        "before": "退回仓POD + 质检结论",
+        "after": "WMS库存台账变更日志"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J22",
+        "before": null,
+        "after": "N09 收货 & 上架"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K22",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L22",
+        "before": null,
+        "after": "S11A_INVENTORY_ROTATION"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M22",
+        "before": null,
+        "after": "阶段与节点定义!A20:H20"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A23",
+        "before": "S18",
+        "after": "s12"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B23",
+        "before": "还箱",
+        "after": "尾程出库"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C23",
+        "before": "6.还箱收尾",
+        "after": "阶段六：尾程履约"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D23",
+        "before": "空柜还箱确认",
+        "after": "尾程商揽收回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E23",
+        "before": "empty_returned_at非空；detention已结清校验",
+        "after": "tracking_no非空；lastmile_carrier非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F23",
+        "before": "还箱完成",
+        "after": "妥投POD"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G23",
+        "before": "S19",
+        "after": "s13 / s13a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H23",
+        "before": "卸货后48h",
+        "after": "订单触发24h内"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I23",
+        "before": "码头还箱回执 + 设备号",
+        "after": "尾程商API首扫 + tracking"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J23",
+        "before": null,
+        "after": "N10 订单履约 & 出库"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K23",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L23",
+        "before": null,
+        "after": "S12_OUTBOUND_DISPATCH"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M23",
+        "before": null,
+        "after": "阶段与节点定义!A21:H21"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A24",
+        "before": "S19",
+        "after": "s13"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B24",
+        "before": "费用结算",
+        "after": "妥投"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C24",
+        "before": "6.管理",
+        "after": "阶段六：尾程履约"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D24",
+        "before": "费用账单录入",
+        "after": "POD签收回传"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E24",
+        "before": "cost_total_usd非空；各项明细齐备",
+        "after": "pod_confirmed_at非空"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F24",
+        "before": "账单确认",
+        "after": "生命周期关闭"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G24",
+        "before": "S20",
+        "after": "（终态）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H24",
+        "before": "到港后15日",
+        "after": "—"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I24",
+        "before": "账单比对 + 财务确认",
+        "after": "签收凭证 + 妥投状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J24",
+        "before": null,
+        "after": "N11 尾程派送"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K24",
+        "before": null,
+        "after": "主节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L24",
+        "before": null,
+        "after": "S13_DELIVERED"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M24",
+        "before": null,
+        "after": "阶段与节点定义!A22:H22"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N24",
+        "before": null,
+        "after": "原PRD将妥投标终态；与后续退货、结算、归档的对象边界待核。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A25",
+        "before": "S20",
+        "after": "s13a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B25",
+        "before": "异常复盘",
+        "after": "退货处理"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C25",
+        "before": "6.管理",
+        "after": "阶段七：逆向 & 结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D25",
+        "before": "L3闭环触发",
+        "after": "派送失败/拒收/自提超期"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E25",
+        "before": "5Whys报告已生成",
+        "after": "return_reason已记录"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F25",
+        "before": "复盘归档",
+        "after": "退回仓收货"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G25",
+        "before": "S21",
+        "after": "重新入池（目标节点待定）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H25",
+        "before": "L3:48h内",
+        "after": "48h内重投"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I25",
+        "before": "根因分析报告编号",
+        "after": "退回仓POD + 质检结论"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J25",
+        "before": null,
+        "after": "N12 退货处理"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K25",
+        "before": null,
+        "after": "子状态"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M25",
+        "before": null,
+        "after": "阶段与节点定义!A23:H23"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "N25",
+        "before": null,
+        "after": "原PRD重入池目标s11b无基准定义，标为待定；基准系统枚举空白，未编造。"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "A26",
+        "before": "S21",
+        "after": "s9a"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B26",
+        "before": "归档",
+        "after": "还箱"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C26",
+        "before": "6.管理",
+        "after": "阶段七：逆向 & 结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D26",
+        "before": "归档指令",
+        "after": "空柜还箱确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E26",
+        "before": "全链路数据完整度=100%",
+        "after": "empty_returned_at非空；detention已结清校验"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F26",
+        "before": "—",
+        "after": "还箱完成"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G26",
+        "before": "（终态）",
+        "after": "费用结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H26",
+        "before": "闭环后7日",
+        "after": "卸货后48h"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I26",
+        "before": "文档索引 + 生命周期关闭标记",
+        "after": "码头还箱回执 + 设备号"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J26",
+        "before": null,
+        "after": "N13 还箱 & 费用结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K26",
+        "before": null,
+        "after": "逆向节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L26",
+        "before": null,
+        "after": "S9_END_EMPTY_RETURN"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M26",
+        "before": null,
+        "after": "阶段与节点定义!A24:H24"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B27",
+        "before": null,
+        "after": "费用结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C27",
+        "before": null,
+        "after": "阶段七：逆向 & 结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D27",
+        "before": null,
+        "after": "费用账单录入"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E27",
+        "before": null,
+        "after": "cost_total_usd非空；各项明细齐备"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F27",
+        "before": null,
+        "after": "账单确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G27",
+        "before": null,
+        "after": "异常复盘"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H27",
+        "before": null,
+        "after": "到港后15日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I27",
+        "before": null,
+        "after": "账单比对 + 财务确认"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J27",
+        "before": null,
+        "after": "N13 还箱 & 费用结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K27",
+        "before": null,
+        "after": "管理节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L27",
+        "before": null,
+        "after": "SETTLEMENT_COST_RECON"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M27",
+        "before": null,
+        "after": "阶段与节点定义!A25:H25"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B28",
+        "before": null,
+        "after": "异常复盘"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C28",
+        "before": null,
+        "after": "阶段七：逆向 & 结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D28",
+        "before": null,
+        "after": "L3闭环触发"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E28",
+        "before": null,
+        "after": "5Whys报告已生成"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F28",
+        "before": null,
+        "after": "复盘归档"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G28",
+        "before": null,
+        "after": "归档"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H28",
+        "before": null,
+        "after": "L3:48h内"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I28",
+        "before": null,
+        "after": "根因分析报告编号"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J28",
+        "before": null,
+        "after": "N13 还箱 & 费用结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K28",
+        "before": null,
+        "after": "管理节点"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L28",
+        "before": null,
+        "after": "REVIEW_EXCEPTION"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M28",
+        "before": null,
+        "after": "阶段与节点定义!A26:H26"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "B29",
+        "before": null,
+        "after": "归档"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "C29",
+        "before": null,
+        "after": "阶段七：逆向 & 结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "D29",
+        "before": null,
+        "after": "归档指令"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "E29",
+        "before": null,
+        "after": "全链路数据完整度=100%"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "F29",
+        "before": null,
+        "after": "—"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "G29",
+        "before": null,
+        "after": "（终态）"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "H29",
+        "before": null,
+        "after": "闭环后7日"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "I29",
+        "before": null,
+        "after": "文档索引 + 生命周期关闭标记"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "J29",
+        "before": null,
+        "after": "N13 还箱 & 费用结算"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "K29",
+        "before": null,
+        "after": "END"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "L29",
+        "before": null,
+        "after": "ARCHIVE_CLOSURE"
+      },
+      {
+        "sheet": "02_状态机",
+        "cell": "M29",
+        "before": null,
+        "after": "阶段与节点定义!A27:H27"
+      },
+      {
+        "sheet": "04_校验流程",
+        "cell": "B9",
+        "before": "卸货清点提交(S10a)",
+        "after": "卸货清点提交(s10a)"
+      },
+      {
+        "sheet": "04_校验流程",
+        "cell": "D9",
+        "before": "1.delta = actual - expected\n2.delta<0→SHORT; delta>0→OVER; delta=0→进入S11\n3.破损/混货→DAMAGED/MIXED\n4.自动生成差异单 + 拍照证据关联",
+        "after": "1.delta = actual - expected\n2.delta<0→SHORT; delta>0→OVER; delta=0→进入s11\n3.破损/混货→DAMAGED/MIXED\n4.自动生成差异单 + 拍照证据关联"
+      },
+      {
+        "sheet": "04_校验流程",
+        "cell": "E9",
+        "before": "S10b 或 S11",
+        "after": "s10b 或 s11"
+      },
+      {
+        "sheet": "04_校验流程",
+        "cell": "F9",
+        "before": "流转S10b并锁定差异件，禁止上架",
+        "after": "流转s10b并锁定差异件，禁止上架"
+      },
+      {
+        "sheet": "05_接口契约",
+        "cell": "D4",
+        "before": "container{container_no, current_node:S0, entered_at, version}",
+        "after": "container{container_no, current_node:s0, entered_at, version}"
+      },
+      {
+        "sheet": "05_接口契约",
+        "cell": "D9",
+        "before": "{discrepancy_id, target_node:S10b, sellable_locked:true}",
+        "after": "{discrepancy_id, target_node:s10b, sellable_locked:true}"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C4",
+        "before": "S1",
+        "after": "s1"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C5",
+        "before": "S3",
+        "after": "s3"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C6",
+        "before": "S5",
+        "after": "s5"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C7",
+        "before": "S6",
+        "after": "s6"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C8",
+        "before": "S7",
+        "after": "s7"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C9",
+        "before": "S7a",
+        "after": "s7a"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C10",
+        "before": "S7",
+        "after": "s7"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C11",
+        "before": "S8",
+        "after": "s8"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C12",
+        "before": "S9",
+        "after": "s9"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C13",
+        "before": "S10",
+        "after": "s10"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C14",
+        "before": "S10b",
+        "after": "s10b"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "H14",
+        "before": "实收≠应收→自动触发S10b",
+        "after": "实收≠应收→自动触发s10b"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C15",
+        "before": "S11",
+        "after": "s11"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C16",
+        "before": "S11a",
+        "after": "s11a"
+      },
+      {
+        "sheet": "07_异常体系",
+        "cell": "C17",
+        "before": "S12",
+        "after": "s12"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C18",
+        "before": "S0入场",
+        "after": "s0入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C19",
+        "before": "S1入场",
+        "after": "s1入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C20",
+        "before": "S2入场",
+        "after": "s2入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C21",
+        "before": "S3入场",
+        "after": "s3入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C22",
+        "before": "S4入场",
+        "after": "s4入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C23",
+        "before": "S5入场",
+        "after": "s5入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C24",
+        "before": "S6入场",
+        "after": "s6入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C25",
+        "before": "S7入场",
+        "after": "s7入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C26",
+        "before": "S7a入场",
+        "after": "s7a入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C27",
+        "before": "S8入场",
+        "after": "s8入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C28",
+        "before": "S9入场",
+        "after": "s9入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C29",
+        "before": "S10入场",
+        "after": "s10入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C30",
+        "before": "S10a入场",
+        "after": "s10a入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C31",
+        "before": "S10b入场",
+        "after": "s10b入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C32",
+        "before": "S11入场",
+        "after": "s11入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C33",
+        "before": "S11a",
+        "after": "s11a"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C34",
+        "before": "S12入场",
+        "after": "s12入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C35",
+        "before": "S13入场",
+        "after": "s13入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C36",
+        "before": "S9a入场",
+        "after": "s13a入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C37",
+        "before": "S18入场",
+        "after": "s9a入场"
+      },
+      {
+        "sheet": "08_埋点与看板",
+        "cell": "C38",
+        "before": "S19入场",
+        "after": "费用结算入场"
+      },
+      {
+        "sheet": "09_审计与幂等",
+        "cell": "C8",
+        "before": "状态变更前校验 target_node 合法且 > current_node（异常子状态除外）",
+        "after": "状态变更按受控合法转换表校验，不按节点编号大小或字符串顺序比较；迟到事件不得回退已完成节点，异常恢复按既有合法转换处理；无编号节点使用基准既有系统枚举标识。"
+      },
+      {
+        "sheet": "09_审计与幂等",
+        "cell": "B11",
+        "before": "S21归档前校验全链路数据完整性",
+        "after": "归档归档前校验全链路数据完整性"
+      },
+      {
+        "sheet": "10_非功能与配置",
+        "cell": "C9",
+        "before": "主节点枚举预留 S22-S30；异常子状态动态追加",
+        "after": "当前节点编号与名称严格引用基准表；新增中转/海铁等节点或枚举仅为候选，需另行定案；不得将S22-S30占位当作已定义节点。"
+      }
+    ]
+  }
+]
